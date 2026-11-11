@@ -17,7 +17,6 @@ internal class EIdResponse : EIdResponseBase
             StatusMessage = GrandIdObject?.Message?.HintCode,
             SessionId = GrandIdObject?.SessionId,
             QrCode = GrandIdObject?.QrCode,
-            AutoStartToken = GrandIdObject?.AutoStartToken,
             UserAttributes = UserAttributes
         };
 }
@@ -29,7 +28,6 @@ internal class GrandIdObject
 
     public string? SessionId { get; init; }
     public string? QrCode { get; init; }
-    public string? AutoStartToken { get; init; }
 }
 
 internal class MessageObject
@@ -49,7 +47,6 @@ public class GetSessionResponse : IGetSessionResponse
 
     public string? SessionId { get; init; }
     public string? QrCode { get; init; }
-    public string? AutoStartToken { get; init; }
 
     public IUserAttributes? UserAttributes { get; init; }
 }

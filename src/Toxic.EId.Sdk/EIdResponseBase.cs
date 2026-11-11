@@ -23,6 +23,10 @@ public interface IFederatedLoginResponse
     string? SessionId { get; }
     string? QrCode { get; }
     string? RedirectUrl { get; }
+
+    /// <summary>
+    /// A reference token from the remote service used to start the client app.
+    /// </summary>
     string? RefToken { get; }
 }
 
